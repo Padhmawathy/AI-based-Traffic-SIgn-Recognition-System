@@ -1,0 +1,5 @@
+{
+  "name": "AI Traffic Sign Recognizer",
+  "description": "An AI-powered web application that accurately recognizes and interprets traffic signs from user-uploaded images, providing their meaning and the required driver actions.",
+  "requestFramePermissions": []
+}
